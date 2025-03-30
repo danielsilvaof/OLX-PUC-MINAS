@@ -3,17 +3,21 @@
 
 Trabalho Interdisciplinar - Aplicacões Web
 
-`CURSO`: 
+`CURSO`: Análise e Desenvolvimento de Sistemas
 
-`SEMESTRE:`
+`SEMESTRE`: 1
 
 `OBJETIVO ODS:` > Inclua os numeros e a descrição do(s) objetivo(s) ODS da ONU que o Projeto vai atender. 
 
 ## Participantes
 
 Os membros do grupo são: 
-- Fulano da Silva
-- Ciclano Albuquerque
+- Arthur Silva
+- Bruno Silva
+- Daniel Silva
+- Davi Parma
+- Felippe Salvo
+- Igor Tiago
 
 > Inclua a lista dos membros da equipe com seus nomes completos.
 
