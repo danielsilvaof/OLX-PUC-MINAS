@@ -13,11 +13,11 @@ Trabalho Interdisciplinar - Aplicacões Web
 
 Os membros do grupo são: 
 - Arthur Silva
-- Bruno Silva
-- Daniel Silva
+- Bruno Silva Moreira
+- Daniel Silva de Oliveira
 - Davi Parma
-- Felippe Salvo
-- Igor Tiago
+- Felippe Salvo de Mendonça
+- Igor Tiago Ribeiro Matos
 
 > Inclua a lista dos membros da equipe com seus nomes completos.
 
@@ -55,3 +55,6 @@ Aprenda Markdown e use-o para documentar o projeto
 > [Sintaxe básica de gravação e formatação no GitHub](https://guides.github.com/features/mastering-markdown/)
 
 > [Suporte Github](https://help.github.com/pt/github/writing-on-github/getting-started-with-writing-and-formatting-on-github)
+
+
+link canvas projeto: https://www.canva.com/design/DAGjVitpa5E/mysCh3MIsyb_mZc8_v6_mw/edit?utm_content=DAGjVitpa5E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
