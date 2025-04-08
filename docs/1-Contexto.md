@@ -1,7 +1,7 @@
 # Introdução
 
 ## Problema
->Atualmente, os alunos da PUC enfrentam dificuldades para comprar e vender itens usados dentro da comunidade acadêmica. Muitos utilizam redes sociais ou grupos de WhatsApp, o que pode resultar em problemas como falta de segurança, dificuldade em encontrar produtos específicos e ausência de um ambiente dedicado para esse tipo de transação.
+Atualmente, os alunos da PUC enfrentam dificuldades para comprar e vender itens usados dentro da comunidade acadêmica. Muitos utilizam redes sociais ou grupos de WhatsApp, o que pode resultar em problemas como falta de segurança, dificuldade em encontrar produtos específicos e ausência de um ambiente dedicado para esse tipo de transação.
 Além disso, a falta de um espaço centralizado dificulta a comunicação eficiente entre compradores e vendedores, aumentando o risco de fraudes e dificultando a organização das ofertas disponíveis.
 
 > **Links Úteis**:
