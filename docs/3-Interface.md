@@ -10,7 +10,7 @@
 
 ## User Flow
 
-![Exemplo de UserFlow](images/userflow.jpg)
+![Exemplo de UserFlow](images/userFlow.png)
 
 > Fluxo de usuário (User Flow) é uma técnica que permite ao desenvolvedor
 > mapear todo fluxo de telas do site ou app. Essa técnica funciona
@@ -20,6 +20,10 @@
 > **Links Úteis**:
 > - [User Flow: O Quê É e Como Fazer?](https://medium.com/7bits/fluxo-de-usu%C3%A1rio-user-flow-o-que-%C3%A9-como-fazer-79d965872534)
 > - [User Flow vs Site Maps](http://designr.com.br/sitemap-e-user-flow-quais-as-diferencas-e-quando-usar-cada-um/)
+
+- [Link miro onde foi editado e feito nosso Wireframe e User Flow](https://miro.com/welcomeonboard/NENTeHhpM000RzYrVFhjMUFyTXl2MEo4c1Btdy96T2FHVkErbTAxTDdVVEllakgzaFgrZ0pCUXdFQVdQUFJiVGxzOWh6OVVJalhCMWZGUmFHRCs3bTJxOHpTS2dHR3A3T2ZIZ2YvSklqQzJudFBTMXVvdUJBNktVOHBuMkhLUnlhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=762313750443)
+
+
 
 
 ## Wireframes
