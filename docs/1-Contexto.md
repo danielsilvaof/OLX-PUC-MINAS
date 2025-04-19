@@ -15,18 +15,17 @@ Além disso, a falta de um espaço centralizado dificulta a comunicação eficie
 Desenvolver um site de classificados voltado exclusivamente para os alunos da PUC, permitindo a compra e venda de produtos de forma prática e segura dentro da comunidade acadêmica.
 
 Objetivos Específicos
-Criar um sistema de cadastro e autenticação utilizando e-mails acadêmicos para garantir que apenas alunos da PUC possam utilizar a plataforma.
-Implementar um sistema de categorização de produtos para facilitar a busca por itens específicos.
-
+-Site deve ter autenticação atraves de email academico
+-Permitir que os prdotos sejam categorizados
 > 
 > **Links Úteis**:
 > - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
 
 ## Justificativa
 
-> A criação dessa plataforma se justifica pela necessidade de um ambiente seguro e organizado para que os alunos da PUC possam comprar e vender produtos. Atualmente, a falta de um meio oficial leva muitos a utilizarem redes sociais, que não foram projetadas para esse tipo de transação, resultando em dificuldades de comunicação, falta de confiança nos vendedores e risco de golpes.
+>  A falta de um meio oficial leva muitos a utilizarem redes sociais, que não foram projetadas para esse tipo de transação, resultando em dificuldades de comunicação, falta de confiança nos vendedores e risco de golpes.
 Além disso, muitos alunos precisam vender materiais acadêmicos, como livros e equipamentos, ou desejam adquirir produtos a preços mais acessíveis, tornando um marketplace interno uma solução prática e útil para a comunidade universitária.
->
+Diante desse cenario a criacão da nossa plataforma se justifica
 > **Links Úteis**:
 > - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
 
