@@ -11,14 +11,7 @@ Modelagem de Personas: Criação de perfis de usuários para compreender melhor 
 Requisitos Funcionais e Não Funcionais: Definição das funcionalidades essenciais e características técnicas para garantir o desempenho e a segurança do sistema.
 
 ## Personas
-1 - Roberta Prado tem 22 anos e é estudante do oitavo período de Direito na PUC Minas. Além dos estudos, trabalha como estagiária em um renomado escritório de advocacia, o que exige que ela gerencie bem seu tempo e finanças. Para economizar dinheiro, ela busca um marketplace universitário confiável onde possa comprar e vender livros e materiais de estudo usados com segurança. A praticidade na negociação e a possibilidade de interagir com outros estudantes tornam a plataforma essencial para facilitar sua rotina acadêmica e profissional.
-
-2 - Oliver Silva tem 20 anos e cursa o quarto período de Engenharia de Software na PUC Minas. Ele é um entusiasta da tecnologia e gosta de interagir com seus colegas de curso. Como estudante, ele constantemente precisa comprar e vender equipamentos eletrônicos, livros e outros materiais acadêmicos. Para otimizar seu tempo e economizar dinheiro, busca uma plataforma intuitiva e eficiente que lhe permita realizar essas transações de maneira rápida e sem burocracias. Além disso, a possibilidade de trocar informações e dicas sobre produtos com outros alunos da PUC Minas é um grande diferencial para ele.
-
-3 - Junior Freire tem 19 anos e está no segundo período do curso de Jogos Digitais na PUC Minas. Apaixonado por tecnologia e videogames, ele está sempre em busca de periféricos, consoles e componentes para melhorar seu setup gamer. No entanto, como estudante, seu orçamento é limitado, então ele procura uma plataforma onde possa encontrar produtos a preços acessíveis e também vender itens que não utiliza mais. Além disso, deseja um espaço onde possa interagir com outros estudantes que compartilham dos mesmos interesses, criando uma comunidade gamer dentro da universidade.
-
-4 - Julia Santos tem 23 anos e está no sétimo período do curso de Medicina Veterinária na PUC Minas. Desde criança, sempre teve paixão por animais, e essa conexão se estendeu para sua vida acadêmica. Além de precisar de livros e equipamentos específicos para suas aulas práticas, ela também tem pets e busca uma plataforma onde possa encontrar produtos para eles a preços acessíveis. Para Julia, é importante que a plataforma seja segura e tenha uma comunidade confiável, onde possa adquirir e vender materiais com facilidade, além de eventualmente doar itens para colegas que necessitem.
-
+![Exemplo de Personas](images/Personas.png)
 
 > **Links Úteis**:
 > - [Rock Content](https://rockcontent.com/blog/personas/)
@@ -61,17 +54,15 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 |ID    | Descrição do Requisito  | Prioridade |
 |------|-----------------------------------------|----|
 |RF-001| O sistema deve permitir que os usuários editem, pausem ou deletem seus anúncios.  | ALTA | 
-|RF-002| O sistema deve permitir o cadastro de usuários apenas com e-mails institucionais da PUC.| MÉDIA |
-|RF-003| O sistema deve permitir que os usuários publiquem anúncios de itens usados, incluindo título, descrição, preço e imagens.  | ALTA | 
+|RF-002| O sistema deve permitir que os usuários publiquem anúncios de itens usados, incluindo título, descrição, preço e imagens.  | ALTA | 
+|RF-003| O sistema deve permitir o cadastro de usuários apenas com e-mails institucionais da PUC.| MÉDIA |
 |RF-004|O sistema deve oferecer uma funcionalidade de busca e filtragem por categoria, preço e localização dentro da PUC. | MÉDIA |
 |RF-005|O sistema deve permitir que compradores e vendedores conversem através de um chat interno.| MÉDIA |  
-|RF-006| O sistema deve permitir que usuários favoritem anúncios para acessá-los posteriormente. | BAIXA |
-|RF-007|O sistema deve notificar os usuários sobre novas mensagens, atualizações nos anúncios e interações relevantes. | MÉDIA | 
-|RF-008|O sistema deve permitir que os usuários avaliem vendedores após uma negociação concluída.| BAIXA |
-|RF-009|O sistema deve oferecer uma opção para que usuários sinalizem anúncios inadequados ou fraudulentos. | MÉDIA |
-|RF-010|O sistema deve permitir que os usuários definam se querem vender ou trocar os itens anunciados. | MÉDIA |
-
-
+|RF-006|O sistema deve notificar os usuários sobre novas mensagens, atualizações nos anúncios e interações relevantes. | MÉDIA | 
+|RF-007|O sistema deve oferecer uma opção para que usuários sinalizem anúncios inadequados ou fraudulentos. | MÉDIA |
+|RF-008|O sistema deve permitir que os usuários definam se querem vender ou trocar os itens anunciados. | MÉDIA |
+|RF-009|O sistema deve permitir que os usuários avaliem vendedores após uma negociação concluída.| BAIXA |
+|RF-0010| O sistema deve permitir que usuários favoritem anúncios para acessá-los posteriormente. | BAIXA |
 
 
 ### Requisitos não Funcionais

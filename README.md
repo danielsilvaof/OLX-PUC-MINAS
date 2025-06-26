@@ -15,7 +15,7 @@ Os membros do grupo são:
 - Arthur Silva
 - Bruno Silva Moreira
 - Daniel Silva de Oliveira
-- Davi Parma
+- Davi Oliveira Parma Assunção
 - Felippe Salvo de Mendonça
 - Igor Tiago Ribeiro Matos
 
@@ -50,7 +50,7 @@ JavaScript.
 
 ### Links Úteis:
 
-Aprenda Markdown e use-o para documentar o projeto  
+Aprenda Markdown e use-o para documentar o projeto.
 
 > [Sintaxe básica de gravação e formatação no GitHub](https://guides.github.com/features/mastering-markdown/)
 
