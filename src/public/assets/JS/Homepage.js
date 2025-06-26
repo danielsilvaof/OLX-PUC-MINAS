@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", () => {
   
   let currentIndex = 0;
   let intervalId = null;
-  const slideInterval = 5000; // 5 segundos
+  const slideInterval = 5000;  
   
 
   function showSlide(index) {
