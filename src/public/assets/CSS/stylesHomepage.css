@@ -4,7 +4,7 @@ html, body {
   padding: 0;
   height: 100%;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-image: url('public/assets/img/pucfundo');
+  background-image: url('../img/pucdia.jpg');
   background-size: cover;
   background-attachment: fixed;
   background-position: center;
