@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avaliação da Compra - OLX-PUC-MINAS</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="public/assets/CSS/avaliacao.css">
+</head>
+<body class="bg-light">
+
+ 
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">OLX-PUC-MINAS</a>
+      <div class="d-flex align-items-center">
+        <span class="text-white me-2">Bem-vindo, Usuário</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" alt="Avatar" class="rounded-circle" width="40" height="40">
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mt-5">
+    <div class="card shadow p-4">
+      <h2 class="text-center mb-4">Avaliação da Compra</h2>
+
+      <form id="formulario-avaliacao">
+        <div class="mb-3">
+          <label for="produto" class="form-label">Produto comprado</label>
+          <select class="form-select" id="produto" required>
+            <option value="" disabled selected>Selecione um produto</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="vendedor" class="form-label">Vendedor</label>
+          <select class="form-select" id="vendedor" required>
+            <option value="" disabled selected>Selecione um vendedor</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Avaliação</label>
+          <select class="form-select" id="nota" required>
+            <option value="" selected disabled>Selecione uma nota</option>
+            <option value="5">⭐⭐⭐⭐⭐ - Excelente</option>
+            <option value="4">⭐⭐⭐⭐ - Bom</option>
+            <option value="3">⭐⭐⭐ - Razoável</option>
+            <option value="2">⭐⭐ - Ruim</option>
+            <option value="1">⭐ - Péssimo</option>
+          </select>
+        </div>
+
+        <div class="mb-3">
+          <label for="comentario" class="form-label">Comentário</label>
+          <textarea class="form-control" id="comentario" rows="3" placeholder="Conte como foi sua experiência..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Enviar Avaliação</button>
+      </form>
+
+      <div id="mensagem-sucesso" class="alert alert-success mt-4 d-none text-center">
+        ✅ Avaliação enviada com sucesso!
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-primary text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2025 OLX-PUC-MINAS. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="public/assets/JS/avaliacao.js"></script>
+</body>
+</html>
