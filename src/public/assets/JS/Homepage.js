@@ -125,7 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const end = start + itemsPerPage;
   const items = filtrados.slice(start, end);
 
-  // Renderiza os cards de anúncios
+   
   items.forEach(anuncio => {
     const card = document.createElement("div");
     card.classList.add("ad-card");
@@ -181,3 +181,4 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
