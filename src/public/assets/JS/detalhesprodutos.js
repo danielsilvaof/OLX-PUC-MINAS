@@ -61,7 +61,7 @@ if (imagensProduto.length > 0) {
     thumbnailsContainer.appendChild(img);
   });
 } else {
-  mainImage.src = "public/assets/img/default.jpg";
+  mainImage.src = "public/assets/img/logo.jpg";
 }
 
 

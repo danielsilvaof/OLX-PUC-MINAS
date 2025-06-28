@@ -20,7 +20,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto":"/assets/img/logo.png"
+      "foto":"/src/public/assets/img/logo.png"
     },
 
     "localizacao": "Belo Horizonte - MG",
@@ -46,7 +46,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -73,7 +73,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -99,7 +99,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -126,7 +126,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -153,7 +153,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -179,7 +179,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -205,7 +205,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -231,7 +231,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -257,7 +257,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -282,7 +282,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -309,7 +309,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -336,7 +336,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -363,7 +363,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,
@@ -389,7 +389,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto": "/src/public/assets/img/logo.png"
     },
     "localizacao": "Belo Horizonte - MG",
     "ano": 2024,

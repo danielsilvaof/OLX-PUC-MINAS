@@ -7,7 +7,7 @@ let carrinhoData = {
       "descricao": "Cor: Azul | Tipo: Penal",
       "preco": 50.00,
       "quantidade": 1,
-      "imagem": "public/assets/img/livrodireito.png"
+      "imagem": "assets/img/livrodireito.png"
     },
     {
       "id": 2,
@@ -15,7 +15,7 @@ let carrinhoData = {
       "descricao": "Cor: Preta | Tamanho: M",
       "preco": 69.99,
       "quantidade": 1,
-      "imagem": "public/assets/img/mochila.png"
+      "imagem": "assets/img/mochila.png"
     },
     {
       "id": 3,
@@ -23,7 +23,7 @@ let carrinhoData = {
       "descricao": "Cor: Vermelho | Tamanho: M",
       "preco": 72.00,
       "quantidade": 1,
-      "imagem": "public/assets/img/moletom.webp"
+      "imagem": "assets/img/moletom.webp"
     }
   ],
   "resumoPedido": {
@@ -37,7 +37,7 @@ let carrinhoData = {
     "avaliacao": 4.8,
     "curso": "ADS",
     "contato": "31 8819-8824",
-    "imagem": "public/assets/img/cachorro.jpg"
+    "imagem": "assets/img/cachorro.jpg"
   }
 };
 
