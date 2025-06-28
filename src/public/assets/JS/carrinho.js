@@ -7,8 +7,7 @@ let carrinhoData = {
       "descricao": "Cor: Azul | Tipo: Penal",
       "preco": 50.00,
       "quantidade": 1,
-      "imagem": "public/assets/img/livrodireito.png",
-      "favorito": false
+      "imagem": "public/assets/img/livrodireito.png"
     },
     {
       "id": 2,
@@ -16,8 +15,7 @@ let carrinhoData = {
       "descricao": "Cor: Preta | Tamanho: M",
       "preco": 69.99,
       "quantidade": 1,
-      "imagem": "public/assets/img/mochila.png",
-      "favorito": false
+      "imagem": "public/assets/img/mochila.png"
     },
     {
       "id": 3,
@@ -25,8 +23,7 @@ let carrinhoData = {
       "descricao": "Cor: Vermelho | Tamanho: M",
       "preco": 72.00,
       "quantidade": 1,
-      "imagem": "public/assets/img/moletom.webp",
-      "favorito": false
+      "imagem": "public/assets/img/moletom.webp"
     }
   ],
   "resumoPedido": {
@@ -49,8 +46,7 @@ function atualizarCarrinho() {
   const carrinhoContainer = document.querySelector('.card-body');
   const resumoContainer = document.querySelector('.sumario-lista');
   const vendedorContainer = document.querySelector('.info-vendedor');
-  
-  // Limpa todo o carrinho do safado
+
   carrinhoContainer.innerHTML = `
     <div class="card-top py-3">
       <div class="d-flex justify-content-between align-items-center">
@@ -59,8 +55,7 @@ function atualizarCarrinho() {
       </div>
     </div>
   `;
-  
-  // Adiciona os itens do carrinho
+
   carrinhoData.carrinho.forEach(item => {
     const itemHTML = `
       <div class="row mb-4 align-items-center produtos py-3" data-id="${item.id}">
@@ -74,9 +69,9 @@ function atualizarCarrinho() {
             <button class="btn btn-sm btn-outline-danger me-2 btn-remover">
               <i class="fas fa-trash-alt me-1"></i> Remover
             </button>
-            <button class="btn btn-sm btn-outline-secondary btn-favorito ${item.favorito ? 'active' : ''}">
-              <i class="fas fa-heart me-1"></i> ${item.favorito ? 'Favoritado' : 'Favorito'}
-            </button>
+            <a href="avaliacao.html" class="btn btn-sm" style="background-color: #189f8f; color: #fff;">
+              <i class="fas fa-star me-1"></i> Avaliar
+            </a>
           </div>
         </div>
         <div class="col-md-5">
@@ -100,8 +95,7 @@ function atualizarCarrinho() {
     `;
     carrinhoContainer.innerHTML += itemHTML;
   });
-  
-  // Botões de ação
+
   carrinhoContainer.innerHTML += `
     <div class="d-flex justify-content-between mt-4 px-3 pb-3">
       <a href="index.html" class="text-decoration-none">
@@ -114,8 +108,7 @@ function atualizarCarrinho() {
       </button>
     </div>
   `;
-  
-  // Atualiza resumo do pedido
+
   calcularResumo();
   resumoContainer.innerHTML = `
     <li class="list-group-item d-flex justify-content-between align-items-center border-0 py-3">
@@ -131,8 +124,7 @@ function atualizarCarrinho() {
       <strong class="preco2 fs-5">R$ ${carrinhoData.resumoPedido.total.toFixed(2)}</strong>
     </li>
   `;
-  
-  // informações do vendedor
+
   vendedorContainer.innerHTML = `
     <h6 class="fw-bold"><i class="fas fa-store me-2"></i>Informações do Vendedor</h6>
     <div class="d-flex align-items-center mb-3">
@@ -155,64 +147,49 @@ function atualizarCarrinho() {
       <span class="fw-bold">${carrinhoData.vendedor.contato}</span>
     </div>
   `;
-    // Adiciona eventos aos botões
+
   adicionarEventos();
 }
 
 // Função para calcular o pedido
 function calcularResumo() {
   let subtotal = 0;
-  
   carrinhoData.carrinho.forEach(item => {
     subtotal += item.preco * item.quantidade;
   });
-  
   carrinhoData.resumoPedido.subtotal = subtotal;
   carrinhoData.resumoPedido.total = subtotal + carrinhoData.resumoPedido.taxaServico;
 }
 
 // Função para adicionar eventos aos elementos
 function adicionarEventos() {
-  // Botão limpar carrinho
   document.querySelector('.btn-limpar')?.addEventListener('click', limparCarrinho);
-  
-  // Botões de remover item
+
   document.querySelectorAll('.btn-remover').forEach(btn => {
-    btn.addEventListener('click', function() {
+    btn.addEventListener('click', function () {
       const itemId = parseInt(this.closest('.produtos').getAttribute('data-id'));
       removerItem(itemId);
     });
   });
-  
-  // Botões de favoritar
-  document.querySelectorAll('.btn-favorito').forEach(btn => {
-    btn.addEventListener('click', function() {
-      const itemId = parseInt(this.closest('.produtos').getAttribute('data-id'));
-      toggleFavorito(itemId);
-    });
-  });
-  
-  // Botões de aumentar quantidade
+
   document.querySelectorAll('.btn-aumentar').forEach(btn => {
-    btn.addEventListener('click', function() {
+    btn.addEventListener('click', function () {
       const input = this.previousElementSibling;
       input.stepUp();
       atualizarQuantidade(input);
     });
   });
-  
-  // Botões de diminuir quantidade
+
   document.querySelectorAll('.btn-diminuir').forEach(btn => {
-    btn.addEventListener('click', function() {
+    btn.addEventListener('click', function () {
       const input = this.nextElementSibling;
       input.stepDown();
       atualizarQuantidade(input);
     });
   });
-  
-  // quantidade p/ mudanças manuais
+
   document.querySelectorAll('.quantidade-input').forEach(input => {
-    input.addEventListener('change', function() {
+    input.addEventListener('change', function () {
       atualizarQuantidade(this);
     });
   });
@@ -236,20 +213,10 @@ function removerItem(id) {
   }
 }
 
-// Função para favoritar/desfavoritar
-function toggleFavorito(id) {
-  const item = carrinhoData.carrinho.find(item => item.id === id);
-  if (item) {
-    item.favorito = !item.favorito;
-    atualizarCarrinho();
-  }
-}
-
 // Função para atualizar a quantidade
 function atualizarQuantidade(input) {
   const itemId = parseInt(input.closest('.produtos').getAttribute('data-id'));
   const novaQuantidade = parseInt(input.value);
-  
   const item = carrinhoData.carrinho.find(item => item.id === itemId);
   if (item) {
     item.quantidade = novaQuantidade;
@@ -259,11 +226,11 @@ function atualizarQuantidade(input) {
 }
 
 // Inicializa o carrinho quando a página carrega
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
   atualizarCarrinho();
 });
 
 // Pagamento
-document.querySelector('.btn-checkout').addEventListener('click', function() {
+document.querySelector('.btn-checkout')?.addEventListener('click', function () {
   alert('Redirecionando para o pagamento...');
 });
