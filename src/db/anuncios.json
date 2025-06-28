@@ -20,7 +20,7 @@
         "telefone": "(31) 91234-5678",
         "email": "puc@example.com"
       },
-      "foto": "public/assets/img/logo.png"
+      "foto":"/assets/img/logo.png"
     },
 
     "localizacao": "Belo Horizonte - MG",

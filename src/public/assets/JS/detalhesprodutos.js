@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   const urlParams = new URLSearchParams(window.location.search);
   const produtoId = parseInt(urlParams.get("id"), 10);
 
-  const res = await fetch("db/anuncios.json");
+  const res = await fetch("/src/db/anuncios.json");
   const todosProdutos = await res.json();
   const produto = todosProdutos.find(p => p.id == produtoId);
 

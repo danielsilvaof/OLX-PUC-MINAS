@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const itemsPerPage = 9;
   let currentCategoria = "Todos";
 
-  fetch("db/anuncios.json")
+  fetch("/src/db/anuncios.json")
     .then(res => res.json())
     .then(data => {
       anuncios = data;
