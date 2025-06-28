@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", async function () {
   const urlParams = new URLSearchParams(window.location.search);
-  const produtoId = urlParams.get("id") || "1";
+  const produtoId = parseInt(urlParams.get("id"), 10);
 
   const res = await fetch("db/anuncios.json");
   const todosProdutos = await res.json();
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     return;
   }
 
-  // DOM Elements
+
   const mainImage = document.getElementById("mainImage");
   const thumbnailsContainer = document.getElementById("miniaturas");
 
@@ -30,7 +30,6 @@ document.addEventListener("DOMContentLoaded", async function () {
   const avaliacaoContainer = document.getElementById("avaliacao");
   const membroDesde = document.getElementById("membroDesde");
 
-  // Preencher dados principais
   tituloProduto.textContent = produto.titulo;
   descricaoProduto.textContent = produto.descricao;
   precoProduto.textContent = typeof produto.preco === "number" ? `R$ ${produto.preco.toFixed(2)}` : produto.preco;
@@ -38,32 +37,35 @@ document.addEventListener("DOMContentLoaded", async function () {
   condicao.textContent = produto.condicao || "-";
   localizacao.textContent = produto.localizacao || "-";
 
-  // Imagens
+  
   thumbnailsContainer.innerHTML = "";
 
-  if (produto.imagens && produto.imagens.length > 0) {
-    mainImage.src = produto.imagens[0];
+const imagensProduto = produto.imagens || produto.imagem || [];
 
-    produto.imagens.forEach((src, index) => {
-      const img = document.createElement("img");
-      img.src = src;
-      img.alt = `Miniatura ${index + 1}`;
-      img.className = "img-thumbnail thumb-img";
-      if (index === 0) img.classList.add("active-thumb");
+if (imagensProduto.length > 0) {
+  mainImage.src = imagensProduto[0];
 
-      img.addEventListener("click", () => {
-        mainImage.src = src;
-        document.querySelectorAll(".thumb-img").forEach(i => i.classList.remove("active-thumb"));
-        img.classList.add("active-thumb");
-      });
+  imagensProduto.forEach((src, index) => {
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = `Miniatura ${index + 1}`;
+    img.className = "img-thumbnail thumb-img";
+    if (index === 0) img.classList.add("active-thumb");
 
-      thumbnailsContainer.appendChild(img);
+    img.addEventListener("click", () => {
+      mainImage.src = src;
+      document.querySelectorAll(".thumb-img").forEach(i => i.classList.remove("active-thumb"));
+      img.classList.add("active-thumb");
     });
-  } else {
-    mainImage.src = produto.imagem || "public/assets/img/default.jpg";
-  }
 
-  // Vendedor
+    thumbnailsContainer.appendChild(img);
+  });
+} else {
+  mainImage.src = "public/assets/img/default.jpg";
+}
+
+
+ 
   if (produto.vendedor) {
     nomeVendedor.textContent = produto.vendedor.nome;
     fotoVendedor.src = produto.vendedor.foto;
@@ -72,7 +74,6 @@ document.addEventListener("DOMContentLoaded", async function () {
     telefone.textContent = produto.vendedor.contato?.telefone || "-";
     membroDesde.textContent = produto.vendedor.membroDesde || "-";
 
-    // Estrelas de avaliação
     const estrelasCheias = Math.floor(produto.vendedor.avaliacao);
     const estrelaMeia = produto.vendedor.avaliacao % 1 >= 0.5;
     avaliacaoContainer.innerHTML = "";
@@ -90,26 +91,30 @@ document.addEventListener("DOMContentLoaded", async function () {
     document.querySelector(".vendedor-card").style.display = "none";
   }
 
-  // Botões
-  document.getElementById("btnCarrinho").addEventListener("click", () => {
-    const carrinho = JSON.parse(localStorage.getItem("carrinho") || "[]");
-    carrinho.push(produto);
-    localStorage.setItem("carrinho", JSON.stringify(carrinho));
-    alert("Produto adicionado ao carrinho!");
-  });
+  function mostrarToast(mensagem) {
+    const toast = document.getElementById("toast");
+    toast.textContent = mensagem;
+    toast.classList.add("show");
+
+    setTimeout(() => {
+      toast.classList.remove("show");
+    }, 3000);
+  }
 
   document.getElementById("btnComprar").addEventListener("click", (e) => {
-  e.preventDefault();
-  window.location.href = "carrinho.html";
-});
+    e.preventDefault();
+    setTimeout(() => {
+      window.location.href = "carrinho.html";
+    }, );
+  });
 
-
+document.getElementById("btnCarrinho").addEventListener("click", (e) => {
+    e.preventDefault();
+    mostrarToast("Produto adicionado ao carrinho");
+  });
+  
   document.getElementById("btnChat").addEventListener("click", (e) => {
     e.preventDefault();
-    if (produto.vendedor?.contato?.email) {
-      alert("Chat Indisponivel!");
-    } else {
-      alert("Chat Indisponivel!");
-    }
+    mostrarToast("Chat indisponível no momento");
   });
 });
