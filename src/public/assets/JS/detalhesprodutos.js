@@ -117,4 +117,10 @@ document.getElementById("btnCarrinho").addEventListener("click", (e) => {
     e.preventDefault();
     mostrarToast("Chat indisponível no momento");
   });
+  document.getElementById("btnAvaliar").addEventListener("click", (e) => {
+    e.preventDefault();
+    setTimeout(() => {
+      window.location.href = "avaliacao.html";
+    }, );
+  });
 });
