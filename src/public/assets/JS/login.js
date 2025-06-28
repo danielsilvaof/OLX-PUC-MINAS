@@ -79,8 +79,9 @@ if (botaoCadastro) {
 
         usuarios.push(novoUsuario);
         salvarUsuarios(usuarios);
+        alert(`Cadastro realizado com sucesso`);
 
-        window.location.href = "index.html";
+        window.location.href = "Login.html";
     });
 }
 
