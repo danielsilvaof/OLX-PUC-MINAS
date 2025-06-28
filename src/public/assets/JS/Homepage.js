@@ -180,3 +180,22 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+// Busca simples - versão garantida
+const campoBusca = document.getElementById('campoBusca');
+
+campoBusca.addEventListener('keyup', function() {
+    const termo = this.value.toLowerCase();
+    const cards = document.querySelectorAll('.ad-card');
+    
+    cards.forEach(card => {
+        const titulo = card.querySelector('h3').textContent.toLowerCase();
+        const descricao = card.querySelector('p').textContent.toLowerCase();
+        
+        if (titulo.includes(termo) || descricao.includes(termo)) {
+            card.style.display = 'block';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+});
