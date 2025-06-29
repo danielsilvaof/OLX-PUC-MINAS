@@ -28,7 +28,20 @@
 
 ## Wireframes
 
-![Wireframe OLX-PUCMINAS](images/OLXW-WIREFRAME.jpg)
+-Wireframes
+Os wireframes foram desenvolvidos no Figma e orientaram a estrutura da interface:
+Home Page: exibição de produtos em destaque com carrossel e filtros.
+![Wireframe Home Page](images/OLXW-WIREFRAME.jpg)
+Tela de Login/Cadastro: autenticação por e-mail da PUC.
+![Wireframe Tela de Login/Cadastro](<images/WhatsApp Image 2025-06-28 at 20.09.00.jpeg>)
+Tela de Cadastro de Produto: formulário com imagem, preço, descrição e categoria.
+![Wireframe Tela de Cadastro de Produto](<images/WhatsApp Image 2025-06-28 at 21.18.41.jpeg>)
+Detalhes do Produto: galeria de imagens, dados do vendedor e botões de ação.
+![Wireframe Detalhes do Produto](images/Screenshot_185.png)
+Carrinho de Compras: visão resumida dos itens de interesse com informações para contato.
+![Wireframe Carrinho de Compras](images/Screenshot_184.png)
+Avaliação de Vendedor: nota e comentários após transação.
+![Wireframe Avaliação de Vendedor](images/Screenshot_186.png)
 
 > São protótipos usados em design de interface para sugerir a
 > estrutura de um site web e seu relacionamentos entre suas

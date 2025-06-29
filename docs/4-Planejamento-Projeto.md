@@ -78,10 +78,37 @@ Legenda:
 As ferramentas empregadas no projeto são:
 
 - Editor de código.
-- Ferramentas de diagramação.
-- Frameworks 
-- Outras ferramentas externas
+Visual Studio Code (VS Code)
+Utilizado como principal ambiente de desenvolvimento por oferecer suporte a múltiplas linguagens, integração com Git, extensões úteis e uma interface leve e eficiente.
 
+- Ferramentas de diagramação.
+Figma
+Usado para criar os wireframes, protótipos e a interface gráfica do projeto. Facilitou a colaboração visual entre os membros e a definição da experiência do usuário.
+
+Miro
+Empregado na fase de Design Thinking para construção de personas, matriz CSD (Certezas, Suposições e Dúvidas), brainstorming de ideias e user flow.
+
+- Frameworks e Bibliotecas
+Bootstrap
+Aplicado para criação de um layout responsivo e uso de componentes prontos, acelerando o desenvolvimento da interface.
+
+Font Awesome
+Utilizado para inserir ícones intuitivos e modernos na interface, melhorando a usabilidade e o aspecto visual.
+
+- Tecnologias de Desenvolvimento
+HTML, CSS e JavaScript
+Linguagens base da aplicação, responsáveis respectivamente pela estrutura, estilo visual e interações dinâmicas do site.
+
+JSON
+Usado como forma de simular o banco de dados da aplicação durante o desenvolvimento.
+
+- Gerenciamento de Código
+GitHub
+Utilizado como repositório remoto para versionamento do código e colaboração entre os integrantes do grupo.
+
+- Ferramentas de Comunicação
+Discord e WhatsApp
+Aplicações utilizadas para comunicação assíncrona e reuniões rápidas entre os membros da equipe, garantindo alinhamento constante durante o desenvolvimento.
 
 ## Links Úteis
 > - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
