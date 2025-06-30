@@ -18,7 +18,21 @@
 ## Slides
 
 Coloque aqui os slides da apresentação
-
+![slides 1](../images/1.png)
+![slides 2](../images/2.png)
+![slides 3](../images/3.png)
+![slides 4](../images/4.png)
+![slides 5](../images/5.png)
+![slides 6](../images/6.png)
+![slides 7](../images/7.png)
+![slides 8](../images/8.png)
+![slides 9](../images/9.png)
+![slides 10](../images/10.png)
+![slides 11](../images/11.png)
+![slides 12](../images/12.png)
+![slides 13](../images/13.png)
+![slides 14](../images/14.png)
+![slides 15](../images/15.png)
 ## Vídeo
 
 No caso de apresentação gravada, insira aqui o link do vídeo de apresentação.
