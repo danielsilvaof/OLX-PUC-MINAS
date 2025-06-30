@@ -179,23 +179,100 @@ _Descrição da tela principal do sistema._
 ## Telas do requisito 1
 
 _Descrição da tela relativa à atividade 1._
+![Publicação de Anúncios](image.png)
 
-[`Tela da atividade 1`](images/)
 
 _Descrição da tela relativa à atividade 2._
-
-[`Tela da atividade 2`](images/)
-
+![Publicação de Anúncios](images/22.webp)
+![Publicação de Anúncios](images/222.webp)
+Na área de gerenciamento do vendedor, há botões para editar, pausar e excluir anúncios criados. Essas opções são acessíveis somente ao proprietário do anúncio.
 
 ## Telas do requisito 2
 
 _Descrição da tela relativa à atividade 1._
 
-[`Tela da atividade 1`](images/)
+![Publicação de Anúncios](images/image.png)
+
 
 _Descrição da tela relativa à atividade 2._
+![Publicação de Anúncios](images/22.webp)
+![Publicação de Anúncios](images/222.webp)
+O formulário de cadastro de produto permite preencher título, descrição, preço, imagens e categoria. Ele é acessado pelo usuário autenticado via botão "Anunciar" ou similar na navegação.
 
-[`Tela da atividade 2`](images/)
+## Telas do requisito 3
+
+_Descrição da tela relativa à atividade 1._
+![Cadastro com e-mail institucional](<images/WhatsApp Image 2025-06-28 at 20.09.00.jpeg>)
+
+_Descrição da tela relativa à atividade 2._
+![Cadastro com e-mail institucional](<images/33.webp>)
+![Cadastro com e-mail institucional](images/333.webp)
+Na tela de login/cadastro, é obrigatória a inserção de um e-mail institucional da PUC para validação do usuário. Isso garante que apenas membros da comunidade acadêmica possam acessar a plataforma.
 
 
+## Telas do requisito 4
 
+_Descrição da tela relativa à atividade 1._
+![Busca ](images/OLXW-WIREFRAME.jpg)
+
+_Descrição da tela relativa à atividade 2._
+![Busca ](images/Screenshot_190.png)
+um campo de busca textual onde o usuário pode digitar palavras-chave. O sistema realiza a busca por título e descrição dos produtos, retornando apenas os anúncios que contenham os termos buscados. Isso garante maior precisão e usabilidade na navegação.
+
+## Telas do requisito 5
+
+_Descrição da tela relativa à atividade 1._
+![Chat interno](images/Screenshot_185.png)
+
+
+_Descrição da tela relativa à atividade 2._
+![Chat interno](images/44.webp)
+A funcionalidade de contato com o vendedor está disponível na tela de detalhes do produto. O usuário pode clicar em um botão para iniciar a negociação diretamente com o anunciante, facilitando a comunicação segura dentro da plataforma.
+
+## Telas do requisito 6
+
+_Descrição da tela relativa à atividade 1._
+![Controle de Quantidade no Carrinho](images/Screenshot_184.png)
+
+
+_Descrição da tela relativa à atividade 2._
+![Controle de Quantidade no Carrinho](images/Screenshot_191.png)
+Na tela do carrinho de compras, o sistema permite ao usuário visualizar a quantidade de cada item e oferece botões de incremento ( + ) e decremento ( – ) para ajustar a quantidade desejada. Essa funcionalidade oferece maior controle sobre o que será negociado, especialmente em casos de venda de múltiplas unidades.
+
+## Telas do requisito 7
+
+_Descrição da tela relativa à atividade 1._
+![alt text](images/Screenshot_185.png)
+
+
+_Descrição da tela relativa à atividade 2._
+![alt text](images/Screenshot_192.png)
+Na tela de detalhes do produto, são apresentados os dados de contato do vendedor, incluindo o número de telefone (ou botão para revelar contato), além da avaliação feita por outros usuários. Isso permite que compradores analisem a reputação do vendedor antes de iniciar uma negociação, aumentando a segurança nas transações.
+
+## Telas do requisito 8
+
+_Descrição da tela relativa à atividade 1._
+![Carrossel de produtos na Home Page ](images/OLXW-WIREFRAME.jpg)
+
+
+_Descrição da tela relativa à atividade 2._
+![Carrossel de produtos na Home Page ](images/Screenshot_190.png)
+Na Home Page, há um carrossel automático que apresenta produtos em destaque de forma visual e dinâmica. Isso facilita a navegação inicial do usuário e incentiva a exploração de anúncios recentes ou populares logo ao acessar a plataforma.
+
+## Telas do requisito 9
+
+_Descrição da tela relativa à atividade 1._
+![Avaliação de Vendedores](images/Screenshot_186.png)
+
+_Descrição da tela relativa à atividade 2._
+![Avaliação de Vendedores](images/Screenshot_193.png)
+Após a conclusão da negociação, o usuário poderá acessar a tela de avaliação, onde é possível atribuir uma nota e comentar a experiência com o vendedor.
+## Telas do requisito 10
+
+_Descrição da tela relativa à atividade 1._
+![Filtragem por Categoria ](images/OLXW-WIREFRAME.jpg)
+
+
+_Descrição da tela relativa à atividade 2._
+![Filtragem por Categoria](images/55.webp)
+Na tela inicial (Home Page), há um sistema de filtragem por categoria, permitindo que o usuário selecione o tipo de produto que deseja visualizar (ex: livros, eletrônicos, móveis etc.). Essa funcionalidade reduz o tempo de navegação e facilita a descoberta de itens relevantes.

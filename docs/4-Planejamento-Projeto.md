@@ -8,22 +8,22 @@
 
   
 ### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+- _Scrum master_: Felippe Salvo de Mendonça
+- Protótipos: Bruno Silva Moreira
+- Testes: Davi Oliveira Parma Assunção
+- Documentação: Igor Tiago Ribeiro Matos
 
 ### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+- _Scrum master_: Felippe Salvo de Mendonça
+- Desenvolvedor _front-end_: Daniel Silva de Oliveira
+- Desenvolvedor _back-end_: Davi Oliveira Parma Assunção
+- Testes: Arthur Silva
 - 
 ### Sprint 3
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+- _Scrum master_: Felippe Salvo de Mendonça
+- Desenvolvedor _front-end_: Bruno Silva Moreira
+- Desenvolvedor _back-end_: Igor Tiago Ribeiro Matos
+- Testes: Daniel Silva de Oliveira
 
   
 ## Quadro de tarefas
@@ -34,36 +34,37 @@
 
 ## Sprint 1
 
-Atualizado em: 21/04/2024
+Atualizado em: 29/06/2025
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
+| Responsável                  | Tarefa/Requisito                              | Iniciado em | Prazo      | Status | Terminado Em
+
+|Igor Tiago Ribeiro Matos | Documentação: introdução, objetivos e público-alvo | 16/05/2025  | 21/05/2025 | ✔️| 18/05/2025  |
+| Bruno Silva Moreira   | Protótipos e wireframes iniciais (Figma)           | 16/05/2025  | 21/05/2025 | ✔️ | 18/05/2025  |
+| Davi Oliveira Parma Assunção| Testes iniciais da estrutura HTML/CSS              | 16/05/2025 | 21/05/2025 | ✔️| 18/05/2025 |
+| Felippe Salvo de Mendonça| Organização do Trello e cronograma (Scrum Master)  | 16/05/2025  | 21/05/2025  | ✔️| 18/05/2025  |
+
 
 ## Sprint 2
 
-Atualizado em: 21/04/2024
+Atualizado em: 29/06/2025
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Home-Page        | 01/02/2024     | 07/03/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | CSS Unificado    | 03/02/2024     | 10/03/2024 | 📝    |                 |
-| AlunoY        | Página de login  | 01/02/2024     | 07/03/2024 | ⌛     |                 |
-| AlunoK        | Script de login  |  01/01/2024    | 12/03/2024 | ❌    |       |
+| Responsável             | Tarefa/Requisito                                | Iniciado em | Prazo      | Status | Terminado Em
+
+| Daniel Silva de Oliveira| Desenvolvimento da Home Page (carrossel e filtros)     | 29/06/2025  | 03/06/2025 | ✔️| 31/05/2025  |
+|Davi Oliveira Parma Assunção|Lógica de manipulação do JSON e simulação de dados   | 29/06/2025  | 03/06/2025 | ✔️| 31/05/2025  |
+| Arthur Silva           | Execução de testes de usabilidade nas páginas iniciais | 29/06/2025  | 03/06/2025 | ✔️  | 31/05/2025  |
+|Felippe Salvo de Mendonça| Acompanhamento e organização da sprint (Scrum Master)  | 29/06/2025  | 03/06/2025 | ✔️| 31/05/2025  |
 
 ## Sprint 3
 
-Atualizado em: 21/04/2024
+Atualizado em: 29/06/2025
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
+| Responsável             | Tarefa/Requisito                                 | Iniciado em | Prazo      | Status | Terminado Em
+
+| Bruno Silva Moreira       | Detalhes do produto e página de avaliação         | 20/06/2025  | 29/06/2025 | ✔️| 27/06/2025  |
+| Igor Tiago Ribeiro Matos  | Integração de favoritos e ajustes finais em JSON  | 20/06/2025   | 29/06/2025 | ✔️| 27/06/2025  |
+| Daniel Silva de Oliveira  | Execução dos testes finais e validação responsiva | 20/06/2025   | 29/06/2025 | ✔️| 27/06/2025  |
+| Felippe Salvo de Mendonça | Coordenação e empacotamento final da sprint       | 20/06/2025   | 29/06/2025 | ✔️| 27/06/2025  |
 
 Legenda:
 - ✔️: terminado

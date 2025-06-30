@@ -56,13 +56,13 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 |RF-001| O sistema deve permitir que os usuários editem, pausem ou deletem seus anúncios.  | ALTA | 
 |RF-002| O sistema deve permitir que os usuários publiquem anúncios de itens usados, incluindo título, descrição, preço e imagens.  | ALTA | 
 |RF-003| O sistema deve permitir o cadastro de usuários apenas com e-mails institucionais da PUC.| MÉDIA |
-|RF-004|O sistema deve oferecer uma funcionalidade de busca e filtragem por categoria, preço e localização dentro da PUC. | MÉDIA |
+|RF-004|O sistema deve oferecer uma funcionalidade de busca por titulo e descrição. | MÉDIA |
 |RF-005|O sistema deve permitir que compradores e vendedores conversem através de um chat interno.| MÉDIA |  
-|RF-006|O sistema deve notificar os usuários sobre novas mensagens, atualizações nos anúncios e interações relevantes. | MÉDIA | 
-|RF-007|O sistema deve oferecer uma opção para que usuários sinalizem anúncios inadequados ou fraudulentos. | MÉDIA |
-|RF-008|O sistema deve permitir que os usuários definam se querem vender ou trocar os itens anunciados. | MÉDIA |
+|RF-006|O sistema deve oferecer uma opção para que os usuários vejam a quantidade do produto no carrinho, aumentem ou dimunuam a quantidade do produto | MÉDIA | 
+|RF-007|O sistema deve oferecer numero de telefone e avaliação dos vendedores do produto na pagina de detalhes| MÉDIA |
+|RF-008|O sistema deve oferecer um carrosel com os produtos para facilitar a visualização do usuario | MÉDIA |
 |RF-009|O sistema deve permitir que os usuários avaliem vendedores após uma negociação concluída.| BAIXA |
-|RF-0010| O sistema deve permitir que usuários favoritem anúncios para acessá-los posteriormente. | BAIXA |
+|RF-0010| O sistema deve oferecer uma funcionalidade de filtragem por categoria dentro da PUC. | BAIXA |
 
 
 ### Requisitos não Funcionais
