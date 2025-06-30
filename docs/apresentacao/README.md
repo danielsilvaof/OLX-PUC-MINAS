@@ -33,6 +33,7 @@ Coloque aqui os slides da apresentação
 ![slides 13](../images/13.png)
 ![slides 14](../images/14.png)
 ![slides 15](../images/15.png)
+[slides PDf](<../images/OLX - PUC.pdf>)
 ## Vídeo
 
 No caso de apresentação gravada, insira aqui o link do vídeo de apresentação.
